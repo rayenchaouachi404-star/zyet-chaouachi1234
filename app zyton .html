@@ -1,0 +1,83 @@
+
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zyet Chaouachi – Huile d’olive 1 L & 5 L</title>
+<style>
+:root{--bg:#faf7ec;--card:#fff;--ink:#2b2a1e;--muted:#6b6a55;--green:#4b6b1f;--gold:#c9a227;--btn-ink:#fff;--line:#e7e1c6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171a10;--card:#222616;--ink:#f1eed9;--muted:#b4b196;--green:#9cc24a;--gold:#e0bd48;--btn-ink:#14170c;--line:#353a24}}
+:root[data-theme="dark"]{--bg:#171a10;--card:#222616;--ink:#f1eed9;--muted:#b4b196;--green:#9cc24a;--gold:#e0bd48;--btn-ink:#14170c;--line:#353a24}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5}
+.wrap{max-width:860px;margin:0 auto;padding:20px}
+header{text-align:center;padding:48px 0 28px}
+header .logo{font-size:56px}
+h1{font-size:clamp(28px,6vw,44px);margin:8px 0;color:var(--green)}
+header p{color:var(--muted);font-size:18px;margin:0 auto;max-width:520px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:24px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}
+.bottle{font-size:64px}
+.card h2{margin:6px 0;font-size:24px}
+.price{font-size:36px;font-weight:bold;color:var(--gold);margin:6px 0 14px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+a.btn{display:inline-block;padding:12px 20px;border-radius:999px;background:var(--green);color:var(--btn-ink);text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif;font-size:15px}
+a.btn.alt{background:transparent;color:var(--green);border:2px solid var(--green)}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:30px 0;text-align:center}
+.perks div{padding:14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-family:system-ui,sans-serif;font-size:15px}
+.contact{text-align:center;background:var(--green);color:var(--btn-ink);border-radius:18px;padding:28px;margin:20px 0}
+.contact a{color:inherit;font-size:clamp(26px,6vw,38px);font-weight:bold;text-decoration:none}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:16px 0 30px;font-family:system-ui,sans-serif}
+body{padding-bottom:84px}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line);z-index:20}
+.bar a{flex:1;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="logo">🫒</div>
+<h1>Zyet Chaouachi</h1>
+<p>Huile d’olive tunisienne pressée à froid, 100 % naturelle, directement du producteur à votre table.</p>
+</header>
+
+<section class="grid">
+<div class="card">
+<div class="bottle">🍾</div>
+<h2>Bouteille 1 litre</h2>
+<div class="price">15 DT</div>
+<div class="btns">
+<a class="btn" href="tel:+21698822398">📞 Appeler</a>
+<a class="btn alt" href="https://wa.me/21698822398?text=Bonjour%2C%20je%20veux%20commander%20l%E2%80%99huile%20d%E2%80%99olive%201%20litre">WhatsApp</a>
+</div>
+</div>
+<div class="card">
+<div class="bottle">🛢️</div>
+<h2>Bidon 5 litres</h2>
+<div class="price">65 DT</div>
+<div class="btns">
+<a class="btn" href="tel:+21698822398">📞 Appeler</a>
+<a class="btn alt" href="https://wa.me/21698822398?text=Bonjour%2C%20je%20veux%20commander%20l%E2%80%99huile%20d%E2%80%99olive%205%20litres">WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section class="perks">
+<div>🌿 100 % naturelle</div>
+<div>❄️ Première pression à froid</div>
+<div>🚚 Livraison possible</div>
+</section>
+
+<section class="contact">
+<p style="margin:0 0 6px">Pour commander, appelez-nous :</p>
+<a href="tel:+21698822398">98 822 398</a>
+</section>
+<div class="bar"><a class="btn" href="tel:+21698822398">📞 Appeler 98 822 398</a><a class="btn alt" href="https://wa.me/21698822398">WhatsApp</a></div>
+<script>document.querySelectorAll('a[href^="tel:"],a[href^="https://wa.me"]').forEach(function(a){a.target='_top';a.rel='noopener'});</script>
+<footer>© Zyet Chaouachi – Tunisie</footer>
+</div>
+</body>
+</html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
